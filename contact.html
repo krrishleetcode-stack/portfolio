@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Krrish Kumar through the contact form or social links.">
+  <title>Krrish Kumar | Contact</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2354c173'/><text x='50%' y='66%' font-size='58' text-anchor='middle' fill='%23183326' font-family='Arial, sans-serif' font-weight='bold'>K</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Krrish.</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="section-header fade-in">
+      <h1>Contact Me</h1>
+      <p>Have a question, project idea, or just want to say hi? Send a message below.</p>
+    </div>
+
+    <div class="contact-layout fade-in delay-1">
+      <form class="card" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" class="form-control" placeholder="Your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="reason">Reason for contact</label>
+          <select name="reason" id="reason" class="form-control">
+            <option value="inquiry">General Inquiry</option>
+            <option value="support">Support Request</option>
+            <option value="collaboration">Project Collaboration</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" class="form-control" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred reply</label>
+          <div class="inline-options">
+            <label for="reply-email">
+              <input type="radio" id="reply-email" name="reply" value="email" checked> Email
+            </label>
+            <label for="reply-phone">
+              <input type="radio" id="reply-phone" name="reply" value="phone"> Phone
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="inline-options">
+            <label for="subscribe">
+              <input type="checkbox" id="subscribe" name="subscribe"> Subscribe to updates
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          <i class="fa-regular fa-paper-plane"></i> Submit
+        </button>
+      </form>
+
+      <aside class="card social-card">
+        <h3>Connect With Me</h3>
+        <p>You can also reach me directly through any of my social profiles below.</p>
+        <div class="social-links">
+          <a href="mailto:krrishleetcode@gmail.com" class="social-link">
+            <i class="fa-regular fa-envelope"></i>
+            <span>krrishleetcode@gmail.com</span>
+          </a>
+          <a href="https://github.com/krrish-tech" target="_blank" rel="noopener noreferrer" class="social-link">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.instagram.com/krrishkumar_7" target="_blank" rel="noopener noreferrer" class="social-link">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Krrish Kumar. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/krrish-tech" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/krrishkumar_7" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="mailto:krrishleetcode@gmail.com" aria-label="Email">
+          <i class="fa-regular fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
